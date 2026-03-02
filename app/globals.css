@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* 1. Global Reset & Smooth Experience */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  /* This ensures your #FFBF3F background is the default */
+  background-color: #FFBF3F;
+  color: #1a1100;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 2. THE SHARPNESS PROTOCOL */
+img {
+  /* Forces high-fidelity scaling for those new high-res assets */
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: high-quality;
+  
+  /* Prevents distortion */
+  object-fit: cover;
+  
+  /* Eliminates micro-blurring during animations */
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+/* 3. Custom Utilities for World-Class UI */
+.text-shadow-sm {
+  text-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+::selection {
+  background-color: #000000;
+  color: #ffffff;
+}
