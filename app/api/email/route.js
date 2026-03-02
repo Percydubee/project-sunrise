@@ -42,7 +42,7 @@ export async function POST(req) {
 
     // 🚀 Send the email via Resend
     const { data, error } = await resend.emails.send({
-      from: 'Project Sunrise <onboarding@resend.dev>', // Free tier forces this sender address
+      from: 'Project Sunrise <helpdesk@theprojectsunrise.org>', // Free tier forces this sender address
       to: [to], 
       subject: 'Secure Follow-up from Project Sunrise',
       html: htmlContent,
