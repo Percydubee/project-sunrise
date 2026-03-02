@@ -1,6 +1,6 @@
 import './globals.css';
 import { Manrope } from 'next/font/google';
-import { Analytics } from '@vercel/analytics/react'; // 1. Added the Analytics import
+import { Analytics } from '@vercel/analytics/next';
 
 // Load the "Manrope" font - professional, modern, and highly readable
 const manrope = Manrope({ 
